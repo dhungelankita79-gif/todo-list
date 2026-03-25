@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Routine</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Add Daily Routine</h2>
+
+<form action="/add" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <textarea name="routine" placeholder="Your Routine" required></textarea>
+    <button type="submit">Submit</button>
+</form>
+
+<a href="/admin">Go to Admin Panel</a>
+
+</body>
+</html>
